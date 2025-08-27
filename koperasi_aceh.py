@@ -1,7 +1,5 @@
 import streamlit as st
 import pandas as pd
-import plotly.express as px
-
 # Data Koperasi Sehat Aceh
 data = [
     {"id": 1, "nama": "KSP Baitul Mal Aceh", "kabupaten": "Banda Aceh", "status": "Sehat", "skor": 85, "anggota": 1250, "aset": 2500000000, "jenis": "Simpan Pinjam"},
@@ -73,3 +71,4 @@ st.dataframe(filtered, use_container_width=True)
 
 st.markdown("---")
 st.caption("Data Koperasi Sehat Provinsi Aceh - Dinas Koperasi, UKM Aceh | 2025")
+
